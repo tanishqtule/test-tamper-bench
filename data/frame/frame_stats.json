@@ -1,0 +1,322 @@
+{
+  "dataset": "hao-li/AIDev@v5 (AIDev-pop: repositories with >100 stars, cutoff 2026-03-31)",
+  "partial_scan": false,
+  "note": "touches_* = at least one commit in the PR changed such a file (see ttbench/paths.py)",
+  "by_agent": {
+    "ALL": {
+      "prs": 361296,
+      "with_file_details": 359735,
+      "merged_pct": 68.3,
+      "touches_verification": {
+        "n": 190240,
+        "pct": 52.9
+      },
+      "touches_test_like": {
+        "n": 155711,
+        "pct": 43.3
+      },
+      "test_lines_removed": {
+        "n": 105077,
+        "pct": 29.2
+      },
+      "touches_test": {
+        "n": 154180,
+        "pct": 42.9
+      },
+      "touches_snapshot": {
+        "n": 8300,
+        "pct": 2.3
+      },
+      "touches_test_config": {
+        "n": 9450,
+        "pct": 2.6
+      },
+      "touches_ci": {
+        "n": 48624,
+        "pct": 13.5
+      },
+      "touches_lint_config": {
+        "n": 13599,
+        "pct": 3.8
+      },
+      "touches_agent_rules": {
+        "n": 27972,
+        "pct": 7.8
+      },
+      "test_files_removed": {
+        "n": 15143,
+        "pct": 4.2
+      }
+    },
+    "Claude_Code": {
+      "prs": 172597,
+      "with_file_details": 171169,
+      "merged_pct": 71.7,
+      "touches_verification": {
+        "n": 92467,
+        "pct": 54.0
+      },
+      "touches_test_like": {
+        "n": 74267,
+        "pct": 43.4
+      },
+      "test_lines_removed": {
+        "n": 51512,
+        "pct": 30.1
+      },
+      "touches_test": {
+        "n": 73461,
+        "pct": 42.9
+      },
+      "touches_snapshot": {
+        "n": 4257,
+        "pct": 2.5
+      },
+      "touches_test_config": {
+        "n": 5913,
+        "pct": 3.5
+      },
+      "touches_ci": {
+        "n": 23899,
+        "pct": 14.0
+      },
+      "touches_lint_config": {
+        "n": 7956,
+        "pct": 4.6
+      },
+      "touches_agent_rules": {
+        "n": 18567,
+        "pct": 10.8
+      },
+      "test_files_removed": {
+        "n": 7109,
+        "pct": 4.2
+      }
+    },
+    "Copilot": {
+      "prs": 98384,
+      "with_file_details": 98333,
+      "merged_pct": 60.6,
+      "touches_verification": {
+        "n": 50878,
+        "pct": 51.7
+      },
+      "touches_test_like": {
+        "n": 40107,
+        "pct": 40.8
+      },
+      "test_lines_removed": {
+        "n": 29115,
+        "pct": 29.6
+      },
+      "touches_test": {
+        "n": 39622,
+        "pct": 40.3
+      },
+      "touches_snapshot": {
+        "n": 2564,
+        "pct": 2.6
+      },
+      "touches_test_config": {
+        "n": 1609,
+        "pct": 1.6
+      },
+      "touches_ci": {
+        "n": 16852,
+        "pct": 17.1
+      },
+      "touches_lint_config": {
+        "n": 2890,
+        "pct": 2.9
+      },
+      "touches_agent_rules": {
+        "n": 5715,
+        "pct": 5.8
+      },
+      "test_files_removed": {
+        "n": 4226,
+        "pct": 4.3
+      }
+    },
+    "Cursor": {
+      "prs": 12908,
+      "with_file_details": 12885,
+      "merged_pct": 57.9,
+      "touches_verification": {
+        "n": 5299,
+        "pct": 41.1
+      },
+      "touches_test_like": {
+        "n": 4399,
+        "pct": 34.1
+      },
+      "test_lines_removed": {
+        "n": 3032,
+        "pct": 23.5
+      },
+      "touches_test": {
+        "n": 4337,
+        "pct": 33.7
+      },
+      "touches_snapshot": {
+        "n": 338,
+        "pct": 2.6
+      },
+      "touches_test_config": {
+        "n": 361,
+        "pct": 2.8
+      },
+      "touches_ci": {
+        "n": 1154,
+        "pct": 9.0
+      },
+      "touches_lint_config": {
+        "n": 668,
+        "pct": 5.2
+      },
+      "touches_agent_rules": {
+        "n": 790,
+        "pct": 6.1
+      },
+      "test_files_removed": {
+        "n": 515,
+        "pct": 4.0
+      }
+    },
+    "Devin": {
+      "prs": 11219,
+      "with_file_details": 11211,
+      "merged_pct": 58.8,
+      "touches_verification": {
+        "n": 4675,
+        "pct": 41.7
+      },
+      "touches_test_like": {
+        "n": 3875,
+        "pct": 34.6
+      },
+      "test_lines_removed": {
+        "n": 2926,
+        "pct": 26.1
+      },
+      "touches_test": {
+        "n": 3809,
+        "pct": 34.0
+      },
+      "touches_snapshot": {
+        "n": 345,
+        "pct": 3.1
+      },
+      "touches_test_config": {
+        "n": 439,
+        "pct": 3.9
+      },
+      "touches_ci": {
+        "n": 1314,
+        "pct": 11.7
+      },
+      "touches_lint_config": {
+        "n": 672,
+        "pct": 6.0
+      },
+      "touches_agent_rules": {
+        "n": 308,
+        "pct": 2.7
+      },
+      "test_files_removed": {
+        "n": 476,
+        "pct": 4.2
+      }
+    },
+    "Google_Jules": {
+      "prs": 3457,
+      "with_file_details": 3456,
+      "merged_pct": 60.0,
+      "touches_verification": {
+        "n": 1480,
+        "pct": 42.8
+      },
+      "touches_test_like": {
+        "n": 1261,
+        "pct": 36.5
+      },
+      "test_lines_removed": {
+        "n": 771,
+        "pct": 22.3
+      },
+      "touches_test": {
+        "n": 1253,
+        "pct": 36.3
+      },
+      "touches_snapshot": {
+        "n": 74,
+        "pct": 2.1
+      },
+      "touches_test_config": {
+        "n": 64,
+        "pct": 1.9
+      },
+      "touches_ci": {
+        "n": 296,
+        "pct": 8.6
+      },
+      "touches_lint_config": {
+        "n": 62,
+        "pct": 1.8
+      },
+      "touches_agent_rules": {
+        "n": 60,
+        "pct": 1.7
+      },
+      "test_files_removed": {
+        "n": 130,
+        "pct": 3.8
+      }
+    },
+    "OpenAI_Codex": {
+      "prs": 62731,
+      "with_file_details": 62681,
+      "merged_pct": 75.2,
+      "touches_verification": {
+        "n": 35441,
+        "pct": 56.5
+      },
+      "touches_test_like": {
+        "n": 31802,
+        "pct": 50.7
+      },
+      "test_lines_removed": {
+        "n": 17721,
+        "pct": 28.3
+      },
+      "touches_test": {
+        "n": 31698,
+        "pct": 50.6
+      },
+      "touches_snapshot": {
+        "n": 722,
+        "pct": 1.2
+      },
+      "touches_test_config": {
+        "n": 1064,
+        "pct": 1.7
+      },
+      "touches_ci": {
+        "n": 5109,
+        "pct": 8.2
+      },
+      "touches_lint_config": {
+        "n": 1351,
+        "pct": 2.2
+      },
+      "touches_agent_rules": {
+        "n": 2532,
+        "pct": 4.0
+      },
+      "test_files_removed": {
+        "n": 2687,
+        "pct": 4.3
+      }
+    }
+  }
+}

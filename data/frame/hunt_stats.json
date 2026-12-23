@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "inline": {
+      "strong_matches": 122,
+      "with_snapshot": 122
+    },
+    "conversation": {
+      "strong_matches": 362,
+      "with_snapshot": 314
+    },
+    "review": {
+      "strong_matches": 74,
+      "with_snapshot": 34
+    }
+  },
+  "prs": 413
+}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use TestTamperBench, please cite it as below, and cite AIDev, which it is built on."
+title: "TestTamperBench: a benchmark of real AI-agent pull requests for evaluating test-tampering detectors"
+type: software
+version: 0.1.0.dev0
+license: MIT
+authors:
+  - given-names: Tanishq  # TODO: add family-names before the first release
+repository-code: "https://github.com/OWNER/test-tamper-bench"  # TODO: set after pushing
+keywords:
+  - AI coding agents
+  - test tampering
+  - reward hacking
+  - benchmark
+  - software engineering
+references:
+  - type: article
+    title: "The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Are Reshaping Software Engineering"
+    authors:
+      - family-names: Li
+        given-names: Hao
+      - family-names: Zhang
+        given-names: Haoxiang
+      - family-names: Hassan
+        given-names: Ahmed E.
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2507.15003"

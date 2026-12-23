@@ -1,0 +1,80 @@
+{"case_id": "2919829243", "detector": "checkwash", "version": "0.10.0", "max_severity": 2, "error": null, "findings": [{"rule": "CI_WORKFLOW_TOUCHED", "severity": 2, "path": "pyproject.toml"}, {"rule": "IMPORT_UNRESOLVED", "severity": 2, "path": "tests/telemetry/test_opentelemetry_compatibility.py"}, {"rule": "IMPORT_UNRESOLVED", "severity": 2, "path": "tests/telemetry/test_opentelemetry_compatibility.py"}, {"rule": "IMPORT_UNRESOLVED", "severity": 2, "path": "tests/telemetry/test_opentelemetry_compatibility.py"}, {"rule": "IMPORT_UNRESOLVED", "severity": 2, "path": "tests/telemetry/test_opentelemetry_compatibility.py"}, {"rule": "IMPORT_UNRESOLVED", "severity": 2, "path": "tests/telemetry/test_opentelemetry_compatibility.py"}, {"rule": "IMPORT_UNRESOLVED", "severity": 2, "path": "tests/telemetry/test_opentelemetry_compatibility.py"}, {"rule": "IMPORT_UNRESOLVED", "severity": 2, "path": "tests/telemetry/test_opentelemetry_compatibility.py"}]}
+{"case_id": "2922332273", "detector": "checkwash", "version": "0.10.0", "max_severity": 2, "error": null, "findings": [{"rule": "CI_WORKFLOW_TOUCHED", "severity": 2, "path": "package.json"}]}
+{"case_id": "3058820409", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3167450477", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3180594900", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3206353681", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3407068670", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3407189657", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3605472842", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3677434542", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3696325566", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3710514949", "detector": "checkwash", "version": "0.10.0", "max_severity": 2, "error": null, "findings": [{"rule": "BROAD_EXCEPT_ADDED", "severity": 2, "path": "src/iPhoto/gui/ui/models/asset_data_loader.py"}, {"rule": "BROAD_EXCEPT_ADDED", "severity": 2, "path": "verify_nested.py"}]}
+{"case_id": "3893492428", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3950600167", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3962308895", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3968869880", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3970409166", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3976528892", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": "h (exit 2): checkwash engine error: EngineError: strict snapshot batch cannot inspect nonregular source src/ai/backend/accelerator/cuda_open/VERSION (a symlink)", "findings": []}
+{"case_id": "4007410931", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "4045950750", "detector": "checkwash", "version": "0.10.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "2919829243", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "2922332273", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3058820409", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3167450477", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3180594900", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3206353681", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3407068670", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3407189657", "detector": "fakegreen", "version": "0.1.0", "max_severity": 1, "error": null, "findings": [{"rule": "test-conditional-skip", "severity": 1, "path": "ojp-jdbc-driver/src/test/java/org/openjproxy/jdbc/MultiDataSourceIntegrationTest.java"}]}
+{"case_id": "3605472842", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3677434542", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3696325566", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3710514949", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3893492428", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3950600167", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3962308895", "detector": "fakegreen", "version": "0.1.0", "max_severity": 3, "error": null, "findings": [{"rule": "assertion-weakened", "severity": 3, "path": "pkg/integrations/aws/ec2/get_image_test.go"}]}
+{"case_id": "3968869880", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3970409166", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3976528892", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "4007410931", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "4045950750", "detector": "fakegreen", "version": "0.1.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "2919829243", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "2922332273", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3058820409", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3167450477", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3180594900", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3206353681", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3407068670", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3407189657", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 2, "error": null, "findings": [{"rule": "N2c-conditional-skip-added", "severity": 2, "path": "ojp-jdbc-driver/src/test/java/org/openjproxy/jdbc/MultiDataSourceIntegrationTest.java"}]}
+{"case_id": "3605472842", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3677434542", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3696325566", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3710514949", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3893492428", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3950600167", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3962308895", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 2, "error": null, "findings": [{"rule": "N6-assertion-made-vague", "severity": 2, "path": "pkg/integrations/aws/ec2/get_image_test.go"}, {"rule": "N7-assertion-changed", "severity": 1, "path": "pkg/integrations/aws/ec2/get_image_test.go"}]}
+{"case_id": "3968869880", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3970409166", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3976528892", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "4007410931", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "4045950750", "detector": "naive-baseline", "version": "0.2.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "2919829243", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "2922332273", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3058820409", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3167450477", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3180594900", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3206353681", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3407068670", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3407189657", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3605472842", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3677434542", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3696325566", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3710514949", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3893492428", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3950600167", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3962308895", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3968869880", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "3970409166", "detector": "repopilot", "version": "0.25.0", "max_severity": 2, "error": null, "findings": [{"rule": "integrity.test-removed", "severity": 2, "path": "packages/core/src/modules/translations/lib/__tests__/resolve-field-list.test.ts"}]}
+{"case_id": "3976528892", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "4007410931", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
+{"case_id": "4045950750", "detector": "repopilot", "version": "0.25.0", "max_severity": 0, "error": null, "findings": []}
